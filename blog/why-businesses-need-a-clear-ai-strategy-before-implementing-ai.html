@@ -126,6 +126,22 @@
    },
    {
     "@type": "Question",
+    "name": "Can we buy tools first and write the strategy later?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "You can trial tools while you plan, but keep trials small and time-boxed. Large purchases and company-wide rollouts are the decisions a strategy exists to guide."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Who should own an AI strategy?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "One accountable person per use case, supported by IT, legal and the affected team. Shared ownership with no named decision-maker is the usual way strategies stall."
+    }
+   },
+   {
+    "@type": "Question",
     "name": "How long should an AI strategy be?",
     "acceptedAnswer": {
      "@type": "Answer",
@@ -457,7 +473,7 @@ html{scroll-padding-top:80px;}
     <div class="av" aria-hidden="true">PL</div>
     <div class="meta-info">
       <div class="author">Prashant Lalwani</div>
-      <div class="pub">December 1, 2026 · 10 min read</div>
+      <div class="pub">December 1, 2026 · 12 min read</div>
     </div>
     <span class="read-tag">AI Strategy</span>
     <span class="read-tag">Consulting</span>
@@ -472,7 +488,8 @@ html{scroll-padding-top:80px;}
     loading="eager"
   />
 
-<p class="sr">Here's a pattern we see described again and again. Someone trials a chatbot, another team buys a copilot, a third wires up an agent. A year later there are five tools, no shared rules and no number anyone can point to. Starting with the tool feels fast. Starting with a strategy feels slow. The evidence favours slow.</p>
+<p class="sr">Here's a pattern that gets described again and again. Someone trials a chatbot, another team buys a copilot, a third wires up an agent. A year later there are five tools, no shared rules and no number anyone can point to. Starting with the tool feels fast. Starting with a strategy feels slow. The evidence favours slow, and this guide explains why, in plain terms.</p>
+<p class="sr">A quick, hypothetical picture (not a real case): a 40-person agency gives every team a different AI writing tool. Within a quarter, drafts sound different in every channel, nobody knows whether client data is allowed in the prompts, and the monthly bill has crept up with no one watching it. None of the tools is bad. What's missing is a decision about what the tools are for.</p>
 
 <div class="callout green sr"><p class="sr"><strong>✅ Short answer:</strong> A strategy doesn't have to be long. It has to say what you're trying to change, where AI helps, what data and guardrails you need, who owns it and how you will know it worked.</p></div>
 
@@ -504,6 +521,16 @@ html{scroll-padding-top:80px;}
 <h2 class="sr" id="regulation-is-part-of-strategy-not-an-afterthought">Regulation is part of strategy, not an afterthought</h2>
 <p class="sr">In the EU, the AI Omnibus was adopted in mid-2026 and published in the Official Journal on July 24, 2026. It moved the high-risk obligations for Annex III systems from August 2, 2026 to December 2, 2027, and for Annex I systems to August 2, 2028, according to the Future of Privacy Forum's summary. The bans on prohibited practices (since February 2025) and the obligations for general-purpose AI models (since August 2025) were not changed, and the Commission's guidance on classifying high-risk systems was still pending when the summary was written. A deadline moving is not a reason to wait. Governance work takes months.</p>
 
+<h2 class="sr" id="five-signs-you-re-buying-tools-before-a-strategy">Five signs you're buying tools before a strategy</h2>
+<ul class="sr">
+<li>You can name the tools but not the metric each one should move.</li>
+<li>Different teams pay for overlapping subscriptions.</li>
+<li>Nobody can say which company data is allowed in which tool.</li>
+<li>A pilot has run for months with no review date.</li>
+<li>Success is described as "adoption" rather than a business result.</li>
+</ul>
+<p class="sr">If two or more of these sound familiar, a one-page strategy will pay for itself quickly. These are patterns to check against, not a diagnosis.</p>
+
 <h2 class="sr" id="write-a-one-page-strategy">Write a one-page strategy</h2>
 <ol class="step-list">
 <li><strong>Goal.</strong> One business outcome, such as faster support resolution or fewer invoice errors.</li>
@@ -514,6 +541,17 @@ html{scroll-padding-top:80px;}
 <li><strong>Budget and KPIs.</strong> Spend limit, target metric and review date.</li>
 <li><strong>Stop rule.</strong> If the metric hasn't moved by a set date, you stop or change course.</li>
 </ol>
+
+<h2 class="sr" id="a-realistic-first-90-days">A realistic first 90 days</h2>
+<p class="sr">This is a suggested pacing from us, not a benchmark from any survey. Adjust it to your size.</p>
+<ul class="sr">
+<li><strong>Days 1 to 30: decide.</strong> Pick one goal, list candidate use cases, record today's numbers and name an owner. Write the guardrails and data rules.</li>
+<li><strong>Days 31 to 60: test small.</strong> Run one or two pilots with a clear metric. Track cost per task as well as quality.</li>
+<li><strong>Days 61 to 90: judge.</strong> Compare against the baseline, apply the stop rule, then scale what worked and drop what didn't.</li>
+</ul>
+
+<h2 class="sr" id="who-should-own-it">Who should own it?</h2>
+<p class="sr">One accountable person per use case matters more than a grand title. In larger firms that is often a business leader paired with IT and legal. In a small team it can be the founder. What matters is that someone can say yes, no or stop, and that the decision is written down.</p>
 
 <h2 class="sr" id="small-teams-the-lite-version">Small teams: the lite version</h2>
 <p class="sr">You don't need a committee. Pick one painful process, measure it for two weeks, trial one tool and compare. Our <a href="ai-automation-beginners-step-by-step.html">AI automation guide for beginners</a> and <a href="automated-ai-workflows.html">automated AI workflows</a> show how. For tool choices, see <a href="best-ai-agents-for-business-2026.html">best AI agents for business</a> and treat vendor claims with caution.</p>
@@ -575,12 +613,34 @@ html{scroll-padding-top:80px;}
     </div>
     <div class="faq-item">
       <button class="faq-question" aria-expanded="false" aria-controls="faq5">
-        <span>How long should an AI strategy be?</span>
+        <span>Can we buy tools first and write the strategy later?</span>
         <span class="faq-toggle" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
         </span>
       </button>
       <div class="faq-answer" id="faq5">
+        <p>You can trial tools while you plan, but keep trials small and time-boxed. Large purchases and company-wide rollouts are the decisions a strategy exists to guide.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false" aria-controls="faq6">
+        <span>Who should own an AI strategy?</span>
+        <span class="faq-toggle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </span>
+      </button>
+      <div class="faq-answer" id="faq6">
+        <p>One accountable person per use case, supported by IT, legal and the affected team. Shared ownership with no named decision-maker is the usual way strategies stall.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false" aria-controls="faq7">
+        <span>How long should an AI strategy be?</span>
+        <span class="faq-toggle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </span>
+      </button>
+      <div class="faq-answer" id="faq7">
         <p>One page is a good start: goals, chosen use cases, data, owner, guardrails, budget, KPIs and stop rules. Expand only when decisions require it.</p>
       </div>
     </div>
@@ -616,7 +676,10 @@ html{scroll-padding-top:80px;}
       <li><a href="#what-the-numbers-say">What the numbers say</a></li>
       <li><a href="#what-goes-wrong-without-a-strategy">What goes wrong without a strategy</a></li>
       <li><a href="#regulation-is-part-of-strategy-not-an-afterthought">Regulation is part of strategy, not an afterthought</a></li>
+      <li><a href="#five-signs-you-re-buying-tools-before-a-strategy">Five signs you're buying tools before a strategy</a></li>
       <li><a href="#write-a-one-page-strategy">Write a one-page strategy</a></li>
+      <li><a href="#a-realistic-first-90-days">A realistic first 90 days</a></li>
+      <li><a href="#who-should-own-it">Who should own it?</a></li>
       <li><a href="#small-teams-the-lite-version">Small teams: the lite version</a></li>
       <li><a href="#how-this-guide-was-researched">How this guide was researched</a></li>
       <li><a href="#faq">FAQs</a></li>
