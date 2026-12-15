@@ -3,8 +3,8 @@
 [PHASE] PHASE 1 — NAV + FOOTER + FADE FIX
 [] =======================================================
 [INFO] Fade fix    : 0 pages
-[INFO] Nav added   : 1 · skipped: 767
-[INFO] Footer added: 1 · skipped: 767
+[INFO] Nav added   : 2 · skipped: 766
+[INFO] Footer added: 2 · skipped: 766
 [] =======================================================
 [PHASE] PHASE 2 — SEO META + SCHEMA
 [] =======================================================
