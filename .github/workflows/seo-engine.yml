@@ -25,6 +25,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: seo-and-page-fix
+  cancel-in-progress: false
+
 jobs:
   seo-engine:
     runs-on: ubuntu-latest
@@ -43,6 +47,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      # ── 2b. Run Universal Page Fix before SEO Engine ──
+      - name: Run fade_fix.py (Universal Fix v3)
+        run: python fade_fix.py
 
       # ── 3. Run SEO Engine ──
       - name: Run NeuraPulse SEO Engine

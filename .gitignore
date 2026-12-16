@@ -1,0 +1,14 @@
+# Backups & temporary artifacts
+_cleanup_backup/
+*.bak
+
+# Run logs
+cleanup-log.txt
+logo_run.txt
+enterprise-run-log.txt
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

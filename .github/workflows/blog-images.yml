@@ -1,11 +1,6 @@
 name: 🖼️ Branded Blog Image Generator
 
 on:
-  push:
-    branches: [main, master]
-    paths:
-      - "blog/**.html"
-
   workflow_dispatch:
     inputs:
       mode:

@@ -13,8 +13,6 @@
 name: 🔍 Universal Page Health Check + Auto Fix v3
 
 on:
-  push:
-    branches: [main, master]
   workflow_dispatch:   # run manually from GitHub Actions tab
 
 permissions:
