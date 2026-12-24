@@ -1,10 +1,10 @@
-[INFO] Found 808 HTML files
+[INFO] Found 814 HTML files
 [] =======================================================
 [PHASE] PHASE 1 — NAV + FOOTER + FADE FIX
 [] =======================================================
 [INFO] Fade fix    : 0 pages
-[INFO] Nav added   : 0 · skipped: 808
-[INFO] Footer added: 0 · skipped: 808
+[INFO] Nav added   : 0 · skipped: 814
+[INFO] Footer added: 0 · skipped: 814
 [] =======================================================
 [PHASE] PHASE 2 — SEO META + SCHEMA
 [] =======================================================
@@ -16,12 +16,12 @@
 [] =======================================================
 [PHASE] PHASE 4 — TECHNICAL SEO FILES
 [] =======================================================
-[INFO] sitemap.xml — 808 URLs
+[INFO] sitemap.xml — 814 URLs
 [INFO] robots.txt · sitemap.xml · rss.xml · llms.txt · ai.txt — done
 [] =======================================================
 [PHASE] PHASE 5 — HTML SITEMAP (AUTO)
 [] =======================================================
-[INFO] sitemap.html generated — 808 pages across 8 categories
+[INFO] sitemap.html generated — 814 pages across 8 categories
 [] =======================================================
 [PHASE] PHASE 6 — ENTITY SCHEMA FILES
 [] =======================================================
