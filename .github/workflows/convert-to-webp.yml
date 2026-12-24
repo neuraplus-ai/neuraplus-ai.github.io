@@ -1,0 +1,52 @@
+name: Convert Incoming Blog Images to 1200x630 WebP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/images/blog/_incoming/**"
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q Pillow
+      - name: Resize and convert to WebP
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+
+          inc = Path("assets/images/blog/_incoming")
+          out = Path("assets/images/blog")
+          for src in inc.glob("*.*"):
+              if src.suffix.lower() not in {".jpg", ".jpeg", ".png"}:
+                  continue
+              im = Image.open(src).convert("RGB")
+              im = im.resize((1200, 630), Image.Resampling.LANCZOS)
+              dst = out / f"{src.stem}.webp"
+              im.save(dst, "WEBP", quality=88, method=6)
+              src.unlink()
+              print(f"Converted -> {dst} ({dst.stat().st_size} B)")
+          if inc.exists() and not any(inc.iterdir()):
+              inc.rmdir()
+          PY
+      - name: Commit WebP images
+        run: |
+          git config user.name "NeuraPulse Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/images/blog/
+          if ! git diff --cached --quiet; then
+            git commit -m "assets: convert incoming blog images to 1200x630 WebP"
+            git pull --rebase origin main
+            git push origin main
+          fi
