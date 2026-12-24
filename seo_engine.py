@@ -1,3 +1,4 @@
+import subprocess
 #!/usr/bin/env python3
 """
 ╔══════════════════════════════════════════════════════════════════╗
@@ -38,7 +39,9 @@ CFG = {
     ],
     "skip_dirs":  {".git", "node_modules", ".github", "assets", "schema", "scripts", "_cleanup_backup"},
     "skip_files": {"seo_engine.py", "neurapulse_cleanup.py", "neurapulse_enterprise.py",
-                   "neurapulse_card_injector.py", "master_inject.py", "np-restore.py"},
+                   "neurapulse_card_injector.py", "master_inject.py", "np-restore.py",
+                   "googlea8e9563d4c0c037a.html", "yandex_cb34fff02725e66b.html",
+                   "card-preview.html", "sitemap.html"},
     "topics": [
         "Kimi AI", "ChatGPT", "Claude AI", "Gemini AI", "Groq AI",
         "AI Advertising", "AI Automation", "Prompt Engineering",
@@ -528,7 +531,7 @@ def phase3_geo(files):
     for f in files:
         try: html=f.read_text(encoding="utf-8",errors="ignore")
         except: continue
-        if "NP:GEO" in html: continue
+        if "NP:GEO" in html or "noindex" in html.lower(): continue
         if "<head>" in html:
             html=html.replace("<head>","<head>\n"+geo_block,1)
             f.write_text(html,encoding="utf-8"); updated+=1
@@ -549,8 +552,19 @@ def phase4_technical(files):
 
     xml_urls=[]
     for f in files:
+        try:
+            if "noindex" in f.read_text(encoding="utf-8", errors="ignore").lower():
+                continue
+        except Exception:
+            pass
         u=url_for(f)
-        mod=datetime.datetime.fromtimestamp(f.stat().st_mtime).strftime("%Y-%m-%d")
+        try:
+            rel_p=f.relative_to(ROOT).as_posix()
+            mod=subprocess.check_output(["git","log","-1","--format=%cs","--",rel_p],cwd=ROOT,text=True).strip()
+        except Exception:
+            mod=""
+        if not mod:
+            mod=datetime.datetime.fromtimestamp(f.stat().st_mtime).strftime("%Y-%m-%d")
         is_home=f.name=="index.html" and depth(f)==0
         priority="1.0" if is_home else ("0.9" if depth(f)==0 else "0.8")
         freq="daily" if is_home else ("weekly" if depth(f)==0 else "monthly")
