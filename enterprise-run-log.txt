@@ -1,9 +1,0 @@
-
-════════════════════════════════════════════════════════════
-  NeuraPulse Enterprise System v3.0
-  277 HTML files found
-════════════════════════════════════════════════════════════
-
-
-  Generating SEO files...
-  ✅ robots.txt · sitemap.xml · llms.txt · ai.txt · rss.xml generated

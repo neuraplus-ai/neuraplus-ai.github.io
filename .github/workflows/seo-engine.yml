@@ -50,11 +50,11 @@ jobs:
 
       # ── 2b. Run Universal Page Fix before SEO Engine ──
       - name: Run fade_fix.py (Universal Fix v3)
-        run: python fade_fix.py
+        run: python scripts/fade_fix.py
 
       # ── 3. Run SEO Engine ──
       - name: Run NeuraPulse SEO Engine
-        run: python seo_engine.py
+        run: python scripts/seo_engine.py
 
       # ── 4. Commit and push with rebase to avoid conflicts ──
       - name: Commit & Push Changes

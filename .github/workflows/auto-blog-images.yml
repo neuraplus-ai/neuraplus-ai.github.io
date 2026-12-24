@@ -2,7 +2,7 @@
 # NeuraPulse — Auto Blog Image Generator Workflow
 # Save as: .github/workflows/auto-blog-images.yml
 #
-# IMPORTANT: Script must be named "generate_images.py"
+# IMPORTANT: Script must be named "scripts/generate_images.py"
 # and placed in the ROOT of your repository.
 # ============================================================
 
@@ -59,17 +59,17 @@ jobs:
 
       - name: Verify script exists
         run: |
-          if [ ! -f "generate_images.py" ]; then
-            echo "ERROR: generate_images.py not found in repo root!"
+          if [ ! -f "scripts/generate_images.py" ]; then
+            echo "ERROR: scripts/generate_images.py not found in repo root!"
             exit 1
           fi
-          echo "generate_images.py found OK"
+          echo "scripts/generate_images.py found OK"
 
       - name: Run image generator
         run: |
           MODE="${{ github.event.inputs.mode || 'missing' }}"
           echo "Running in mode: $MODE"
-          python3 generate_images.py $MODE
+          python3 scripts/generate_images.py $MODE
         env:
           PYTHONUNBUFFERED: "1"
 

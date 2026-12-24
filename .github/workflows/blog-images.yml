@@ -36,4 +36,4 @@ jobs:
       - name: Generate branded images
         env:
           RUN_MODE: ${{ github.event.inputs.mode || 'remaining' }}
-        run: python generate_blog_images.py
+        run: python scripts/generate_blog_images.py

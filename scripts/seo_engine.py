@@ -34,6 +34,7 @@ CFG = {
         ("Home",    "index.html"),
         ("Blog",    "blog.html"),
         ("Guide",   "guide.html"),
+        ("Advertise", "advertise.html"),
         ("About",   "about.html"),
         ("Contact", "contact.html"),
     ],

@@ -38,7 +38,7 @@ jobs:
 
       # ── 3. Run the universal fix script ──────────────────────────────
       - name: Run fade_fix.py (Universal Fix v3)
-        run: python fade_fix.py
+        run: python scripts/fade_fix.py
 
       # ── 4. Check if anything changed ─────────────────────────────────
       - name: Check for changes

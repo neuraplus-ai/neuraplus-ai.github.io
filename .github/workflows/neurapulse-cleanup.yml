@@ -22,7 +22,7 @@ jobs:
           python-version: "3.11"
 
       - name: Run Cleanup Script
-        run: python neurapulse_cleanup.py
+        run: python scripts/neurapulse_cleanup.py
 
       - name: Commit cleaned files
         run: |
